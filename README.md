@@ -1,6 +1,6 @@
 # MakeItHappen
 
-[Abrir projeto na Netlify](https://genuine-sfogliatella-589e19.netlify.app/)
+[Abrir projeto na Netlify](https://makelt-happen.netlify.app/)
 
 Lista de tarefas do Programa Trilhas. Adicione e edite tarefas, altere o status, filtre por concluídas ou pendentes e exclua registros. As alterações ficam salvas no navegador.
 
